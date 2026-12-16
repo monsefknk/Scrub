@@ -8,7 +8,7 @@ import Musl
 import Foundation
 import ScrubKit
 
-let version = "0.1.0"
+let version = "0.1.1"
 let usage = """
 scrub \(version) — find and clear stale build output (node_modules, target, .build, DerivedData, venvs…)
 

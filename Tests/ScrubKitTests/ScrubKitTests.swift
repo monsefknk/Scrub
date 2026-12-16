@@ -112,11 +112,11 @@ final class ScrubKitTests: XCTestCase {
         let trashed = try Trash.move(root + "/t/node_modules")
         XCTAssertFalse(FileManager.default.fileExists(atPath: root + "/t/node_modules"))
         XCTAssertTrue(FileManager.default.fileExists(atPath: trashed))
-        try? FileManager.default.removeItem(atPath: trashed)   // don't leave test folders in the user's Trash
         #if os(Linux)
-        XCTAssertTrue(FileManager.default.fileExists(atPath: root + "/xdg/Trash/files/node_modules"))
+        XCTAssertEqual(trashed, root + "/xdg/Trash/files/node_modules")
         XCTAssertTrue(FileManager.default.fileExists(atPath: root + "/xdg/Trash/info/node_modules.trashinfo"))
         #endif
+        try? FileManager.default.removeItem(atPath: trashed)   // don't leave test folders in the user's Trash
     }
 
     func testFormatting() {
