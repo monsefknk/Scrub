@@ -57,7 +57,13 @@ Run again with --clean to move them to the Trash. Every one can be rebuilt (npm 
 
 ## Install
 
-**Download** the binary from the [latest release](https://github.com/monsefknk/Scrub/releases/latest):
+With [Homebrew](https://brew.sh):
+
+```bash
+brew install monsefknk/tap/scrub
+```
+
+**Or download** the binary from the [latest release](https://github.com/monsefknk/Scrub/releases/latest):
 
 ```bash
 # macOS (universal)
@@ -67,8 +73,6 @@ curl -L https://github.com/monsefknk/Scrub/releases/latest/download/scrub-linux-
 
 sudo mv scrub /usr/local/bin/
 ```
-
-**Homebrew:** a tap is on the roadmap.
 
 ## Usage
 
@@ -118,7 +122,7 @@ Requires Swift 6 (Xcode 16+ on macOS, or a [swift.org toolchain](https://www.swi
 
 ## Roadmap
 
-- [ ] Homebrew tap
+- [x] Homebrew tap: `brew install monsefknk/tap/scrub`
 - [ ] Interactive picker (choose which folders to clean)
 - [ ] More ecosystems: CMake build trees, Unity `Library`, Bazel output
 - [ ] Windows support
